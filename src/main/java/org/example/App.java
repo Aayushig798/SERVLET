@@ -20,7 +20,7 @@ public class App
         Tomcat.addServlet(context,"userServlet", new UserServlet());
         context.addServletMappingDecoded("/users","userServlet");
         tomcat.start();
-        System.out.println("SERVER STARTED");
+        System.out.println("SERVER STARTED ");
         tomcat.getServer().await();
 //        System.out.println("SERVER STARTED");
 
